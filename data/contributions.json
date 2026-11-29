@@ -1,49 +1,14 @@
 {
   "username": "spect0er",
-  "updated_at": "2026-11-28T15:29:25.477586+00:00",
-  "total_contributions": 463,
-  "current_streak": 22,
+  "updated_at": "2026-11-29T15:30:48.065201+00:00",
+  "total_contributions": 460,
+  "current_streak": 23,
   "longest_streak": 103,
   "best_day": {
     "date": "2026-07-26",
     "count": 35
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 3,
-      "level": 2
-    },
-    {
-      "date": "2025-11-27",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1861,6 +1826,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0
     }
